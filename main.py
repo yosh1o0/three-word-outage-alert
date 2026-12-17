@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Prod Is Down (someone deployed on a Friday again)"
+LINE = "Database Said No (it has seen the query and chosen peace)"
 
 
 def main() -> None:
